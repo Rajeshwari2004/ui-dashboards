@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "Wireless Headphones",
+    "price": 1999,
+    "total": 120,
+    "image": "https://picsum.photos/seed/p1/200/200"
+  },
+  {
+    "id": "p2",
+    "name": "Smart Watch",
+    "price": 3499,
+    "total": 45,
+    "image": "https://picsum.photos/seed/p2/200/200"
+  },
+  {
+    "id": "p3",
+    "name": "Portable Speaker",
+    "price": 1499,
+    "total": 80,
+    "image": "https://picsum.photos/seed/p3/200/200"
+  }
+]
